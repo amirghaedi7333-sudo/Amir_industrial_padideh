@@ -1,0 +1,35 @@
+* {
+  box-sizing: border-box;
+}
+
+ul {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  list-style: none;
+  margin: 0;
+  padding: 15px 25px;
+
+  background-color: #04294e;
+  border-bottom: 2px solid #04294e;
+
+  direction: ltr;
+}
+
+.link {
+  text-decoration: none;
+  padding: 5px 10px;
+  border: 1px solid blue;
+  border-radius: 10px;
+  color: rgb(232, 239, 239);
+  transition: 0.5s;
+}
+.link:hover {
+  background-color: #0a3b6c;
+  transform: translateY(2px);
+}
+.link:focus {
+  background-color: rgb(6, 83, 97);
+  box-shadow: 1px 2px 2px rgb(237, 235, 235);
+}
